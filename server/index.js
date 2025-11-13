@@ -7,7 +7,7 @@ const port = 5000;
 
 // Middleware setup
 const corsOptions = {
-  origin: 'https://chat-boat-jfcy.onrender.com', 
+  origin: 'https://profile-web-page.onrender.com', 
   
   
   
